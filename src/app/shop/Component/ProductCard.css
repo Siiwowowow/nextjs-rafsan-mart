@@ -1,0 +1,100 @@
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.product-card {
+  border: 1px solid #e1e1e1;
+  border-radius: 10px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.product-image-container {
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  background: #ebe9e9;
+}
+
+.product-image {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.product-details {
+  padding: 15px;
+}
+
+.product-name {
+  font-size: 15px;
+  margin: 0 0 5px 0;
+  color: #111;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.product-description {
+  font-size: 13px;
+  color: #666;
+  margin: 0 0 12px 0;
+  line-height: 1.4;
+  height: 36px;
+  overflow: hidden;
+}
+
+.product-rating {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.star {
+  color: #cccccc;
+  font-size: 14px;
+}
+
+.star.filled {
+  color: #ffb700;
+}
+
+.rating-value {
+  margin-left: 5px;
+  font-size: 13px;
+  color: #666;
+}
+
+.product-pricing {
+  margin-bottom: 15px;
+}
+
+.current-price {
+  font-size: 17px;
+  font-weight: 600;
+  color: #111;
+}
+
+.buy-now-button {
+  width: 100%;
+  padding: 8px;
+  background-color: #e67207;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.buy-now-button:hover {
+  background-color: #0062c4;
+  transform: translateY(-1px);
+}
